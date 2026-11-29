@@ -28,6 +28,6 @@
     "vitest": "^5.0.5"
   },
   "dependencies": {
-    "@larksuiteoapi/node-sdk": "^1.76.0"
+    "@larksuiteoapi/node-sdk": "^1.77.0"
   }
 }
